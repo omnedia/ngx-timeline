@@ -8,7 +8,7 @@ import { NgxTimelineEntryComponent } from "./ngx-timeline-entry.component";
     templateUrl: "./ngx-timeline.component.html",
     styleUrls: ["./ngx-timeline.component.scss"],
     standalone: true,
-    imports: [CommonModule, NgxTimelineEntryComponent],
+    imports: [CommonModule],
     changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class NgxTimelineComponent implements AfterViewInit, OnDestroy {

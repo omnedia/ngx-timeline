@@ -1,8 +1,9 @@
-import { Component, ContentChild, TemplateRef } from "@angular/core";
+import { Component, ContentChild, TemplateRef, ChangeDetectionStrategy } from "@angular/core";
 
 @Component({
     selector: 'om-timeline-entry',
     template: '',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: true,
 })
 export class NgxTimelineEntryComponent {
